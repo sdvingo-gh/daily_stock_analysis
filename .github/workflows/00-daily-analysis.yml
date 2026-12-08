@@ -545,3 +545,5 @@ jobs:
             echo "📜 最近日志（最后 30 行）:"
             tail -30 logs/stock_analysis_*.log 2>/dev/null || echo "无日志"
           fi
+
+# schedule re-registered 2026-12-09 (force GitHub to re-register the cron trigger)
